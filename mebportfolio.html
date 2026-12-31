@@ -1,86 +1,76 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Browse Michael Bird's photography portfolio: macro bug and pollinator studies, experimental multiple exposures, and abstract reflections.">
-    <title>Michael Bird Photography</title>
-    <link href="mebcss.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400&family=Jost:wght@400&family=Spectral:wght@400&display=swap"
-        rel="stylesheet">
-    <script data-goatcounter="https://michaelbird.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio | Michael Bird Photography</title>
+<meta name="description" content="Portfolio of Michael Bird: macro, multiple-exposure and abstract nature photographs in five series.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400&family=Jost:wght@400;500&family=Spectral:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/gallery.css">
+<script data-goatcounter="https://michaelbird.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
 
-<body data-page-title="Portfolio">
-    <div id="site-header"></div>
-    <div id="site-nav"></div>
+<header class="top">
+  <a class="brand" href="/index.html"><span class="mark" aria-hidden="true">MB</span>Michael Bird</a>
+  <nav aria-label="Main"><ul>
+    <li><a href="/mebportfolio.html" aria-current="page">Portfolio</a></li>
+    <li><a href="/blog.html">Observations</a></li>
+    <li><a href="/mebabout.html">About</a></li>
+    <li><a href="/mebcontact.html">Contact</a></li>
+  </ul></nav>
+</header>
 
-    <main class="container py-4">
-        <h1>Portfolio</h1>
-        <p class="lead" style="max-width: 760px;">
-            Browse a selection of work below — macro studies of bugs and pollinators, experimental
-            multiple-exposure frames, and abstract textures and reflections.
-        </p>
+<main id="content">
+  <section class="album">
+    <h1>Portfolio</h1>
+    <div class="intro"><p>Browse a selection of work below — macro studies of bugs and pollinators, experimental multiple-exposure frames, and abstract textures and reflections.</p></div>
+    <div class="row covers">
+      <a class="cover" style="--r:1014/862" href="/petit-monde/">
+        <img src="/petit-monde/bombus.webp" width="1014" height="862" alt="Bumblebee with a red-orange band on white flowers">
+        <h2>Petit Monde</h2>
+        <p>Bees, wasps and butterflies, close enough to look back.</p>
+      </a>
+      <a class="cover" style="--r:1008/1344" href="/fallen/">
+        <img src="/altered-states/leavss.jpg" width="1008" height="1344" alt="Crumpled leaves in orange, magenta and violet">
+        <h2>Fallen</h2>
+        <p>Leaves layered, broken up and rearranged.</p>
+      </a>
+      <a class="cover" style="--r:1200/1595" href="/after-bloom/">
+        <img src="/petit-monde/burning%20rose.webp" width="1200" height="1595" alt="Orange rose glowing against black">
+        <h2>After Bloom</h2>
+        <p>Flowers on black, from tight bud to dry seed head.</p>
+      </a>
+    </div>
+    <div class="row covers">
+      <a class="cover" style="--r:1200/800" href="/altered-exposures/">
+        <img src="/altered-exposures/park-9551.webp" width="1200" height="800" alt="Two large trees with golden leaves against a deep blue sky">
+        <h2>Altered Exposures</h2>
+        <p>Familiar places, photographed more than once in the same frame.</p>
+      </a>
+      <a class="cover" style="--r:2080/1387" href="/altered-states/">
+        <img src="/altered-states/backyard.jpg" width="2080" height="1387" alt="Blue, green and yellow streaks bursting from the center">
+        <h2>Altered States</h2>
+        <p>Rust, rain, shadow and light, a step away from recognizable.</p>
+      </a>
+    </div>
+  </section>
+  <section class="apart">
+      <a class="cover" style="--r:1200/673" href="/AI/">
+        <img src="/AI/butterflies%20on%20ice.webp" width="1200" height="673" alt="Monarch butterflies resting on a piece of ice at sea">
+        <h2>AI images</h2>
+        <p>AI-influenced image studies and experimental portraits, kept apart from the photographs.</p>
+      </a>
+  </section>
+</main>
 
-        <section class="row g-4 py-2">
-            <article class="col-12 col-md-6 col-lg-4">
-                <div class="card h-100 border-0 shadow-sm">
-                    <img src="petit-monde/blossom bee.webp" class="card-img-top" alt="Bee gathering pollen on blossoms">
-                    <div class="card-body d-flex flex-column">
-                        <h2 class="h5 card-title">Petit Monde</h2>
-                        <p class="card-text text-muted">Macro studies and pollinator close-ups.</p>
-                        <a href="petit-monde/" class="btn btn-outline-dark mt-auto">Open Petit Monde Album</a>
-                    </div>
-                </div>
-            </article>
-
-            <article class="col-12 col-md-6 col-lg-4">
-                <div class="card h-100 border-0 shadow-sm">
-                    <img src="altered-exposures/blossomME.webp" class="card-img-top"
-                        alt="Multiple exposure blossom image from Altered Exposures album">
-                    <div class="card-body d-flex flex-column">
-                        <h2 class="h5 card-title">Altered Exposures</h2>
-                        <p class="card-text text-muted">Experimental and environmental frames.</p>
-                        <a href="altered-exposures/" class="btn btn-outline-dark mt-auto">Open Altered Exposures Album</a>
-                    </div>
-                </div>
-            </article>
-
-            <article class="col-12 col-md-6 col-lg-4">
-                <div class="card h-100 border-0 shadow-sm">
-                    <img src="altered-states/shadow%20glass.webp" class="card-img-top"
-                        alt="Shadow on glass abstract image from Altered States album">
-                    <div class="card-body d-flex flex-column">
-                        <h2 class="h5 card-title">Altered States</h2>
-                        <p class="card-text text-muted">Abstract scenes, reflections, and texture studies.</p>
-                        <a href="altered-states/" class="btn btn-outline-dark mt-auto">Open Altered States Album</a>
-                    </div>
-                </div>
-            </article>
-
-            <article class="col-12 col-md-6 col-lg-4">
-                <div class="card h-100 border-0 shadow-sm">
-                    <img src="AI/android%20police%20officer.webp" class="card-img-top"
-                        alt="AI album preview image">
-                    <div class="card-body d-flex flex-column">
-                        <h2 class="h5 card-title">AI</h2>
-                        <p class="card-text text-muted">A gallery of AI-influenced image studies and experimental portraits.</p>
-                        <a href="AI/" class="btn btn-outline-dark mt-auto">Open AI Album</a>
-                    </div>
-                </div>
-            </article>
-        </section>
-    </main>
-
-    <div id="site-footer"></div>
-
-    <script src="mebshared.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<footer>
+  <span>Prints and licensing: <a href="/mebcontact.html">ask Michael</a></span>
+  <span><a href="/AI/">AI images</a>, kept separate from the photographs</span>
+  <span>© 2026 Michael Bird Photography</span>
+</footer>
 </body>
-
 </html>

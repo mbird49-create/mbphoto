@@ -1,69 +1,123 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Michael Bird Photography — fine art and nature photography featuring macro insect studies, multiple exposures, and abstract imagery.">
-    <title>Michael Bird Photography</title>
-    <link href="mebcss.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400&family=Jost:wght@400&family=Spectral:wght@400&display=swap"
-        rel="stylesheet">
-    <script data-goatcounter="https://michaelbird.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Michael Bird Photography | Macro, multiple-exposure and abstract photographs</title>
+<meta name="description" content="Macro, multiple-exposure and abstract nature photographs by Michael Bird.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400&family=Jost:wght@400;500&family=Spectral:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/gallery.css">
+<script data-goatcounter="https://michaelbird.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
+<body>
+<a class="skip" href="#work">Skip to the photographs</a>
 
-<body data-page-title="Home">
-    <div id="site-header"></div>
-    <br>
+<header class="top">
+  <a class="brand" href="/index.html"><span class="mark" aria-hidden="true">MB</span>Michael Bird</a>
+  <nav aria-label="Main"><ul>
+    <li><a href="/mebportfolio.html">Portfolio</a></li>
+    <li><a href="/blog.html">Observations</a></li>
+    <li><a href="/mebabout.html">About</a></li>
+    <li><a href="/mebcontact.html">Contact</a></li>
+  </ul></nav>
+</header>
 
-    <div id="site-nav"></div>
+<main>
+  <section class="hero">
+    <div>
+      <h1>My work asks questions, you make up the stories.</h1>
+      <p>Macro, multiple-exposure and abstract photographs of insects, leaves, flowers and familiar places.</p>
+      <a class="go" href="#work">See the photographs</a>
+    </div>
+    <img src="/altered-exposures/leaf%20mix.webp" width="1000" height="1500" alt="Layered multiple exposure of autumn leaves, with a bright yellow leaf against dark red and blue">
+  </section>
 
+  <section class="series" id="work">
+    <div class="head">
+      <h2>Who is watching whom?</h2>
+      <div><p>Petit Monde: bees, wasps and butterflies, close enough to look back.</p>
+      <a class="go" href="/petit-monde/">Open Petit Monde</a></div>
+    </div>
+    <div class="row">
+      <img style="--r:1200/733" src="/petit-monde/yj%20looking%20at%20you.webp" width="1200" height="733" loading="lazy" alt="Yellowjacket facing the camera, antennae raised">
+      <img style="--r:1200/1502" src="/petit-monde/hairstreak.webp" width="1200" height="1502" loading="lazy" alt="Close-up of a hairstreak butterfly's head and antennae">
+    </div>
+  </section>
 
+  <section class="series">
+    <div class="head">
+      <h2>When does a leaf stop being a leaf?</h2>
+      <div><p>Fallen: leaves layered, broken up and rearranged.</p>
+      <a class="go" href="/fallen/">Open Fallen</a></div>
+    </div>
+    <div class="row">
+      <img style="--r:1123/1404" src="/altered-states/fracture.webp" width="1123" height="1404" loading="lazy" alt="Fractured pale and dark leaf shapes on black">
+      <img style="--r:1125/2000" src="/altered-states/leaf-collage.webp" width="1125" height="2000" loading="lazy" alt="Abstract collage of autumn leaves on pavement">
+      <img style="--r:756/1008" src="/altered-states/gutter.jpg" width="756" height="1008" loading="lazy" alt="Dark red leaves dissolving into a pale, grainy ground">
+    </div>
+  </section>
 
+  <section class="night">
+    <div class="head">
+      <h2>Which of these is the beginning?</h2>
+      <div><p>After Bloom: flowers on black, from tight bud to dry seed head.</p>
+      <a class="go" href="/after-bloom/">Open After Bloom</a></div>
+    </div>
+    <div class="row">
+      <img style="--r:2824/2524" src="/petit-monde/sunflowebud-7866.webp" width="2824" height="2524" loading="lazy" alt="Green sunflower bud beginning to open, on black">
+      <img style="--r:1160/1061" src="/petit-monde/flower.webp" width="1160" height="1061" loading="lazy" alt="Red and yellow flower with drooping petals, on black">
+      <img style="--r:1200/1445" src="/petit-monde/drysun.webp" width="1200" height="1445" loading="lazy" alt="Dried flower head with curled golden petals, on black">
+    </div>
+  </section>
 
-    <!--bootsstrap carousel code snippet-->
+  <section class="series">
+    <div class="head">
+      <h2>How many moments fit in one photograph?</h2>
+      <div><p>Altered Exposures: familiar places, photographed more than once in the same frame.</p>
+      <a class="go" href="/altered-exposures/">Open Altered Exposures</a></div>
+    </div>
+    <div class="row">
+      <img style="--r:1200/800" src="/altered-exposures/snow%20storm.webp" width="1200" height="800" loading="lazy" alt="Multiple exposure of a snow storm, dark strokes over white and blue">
+      <img style="--r:1200/900" src="/altered-exposures/fire%20hydrant.webp" width="1200" height="900" loading="lazy" alt="Blurred red fire hydrant on a gray street corner">
+    </div>
+  </section>
 
-    <main class="container">
-        <div id="myCarousel" class="carousel slide mb-5" data-bs-ride="carousel">
-            <div class="carousel-indicators">
-                <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="active"
-                    aria-current="true" aria-label="Slide 1"></button>
-                <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
-                <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
-            </div>
-            <div class="carousel-inner">
-                <div class="carousel-item active">
-                    <img src="altered-states/leafFire.JPG" class="d-block w-100" alt="Abstract leaf arrangement.">
-                </div>
-                <div class="carousel-item">
-                    <img src="altered-exposures/leaf mix.webp" class="d-block w-100" alt="Rural farm scene.">
-                </div>
-                <div class="carousel-item">
-                    <img src="petit-monde/yj looking at you.webp" class="d-block w-100"
-                        alt="Front-facing yellowjacket portrait">
-                </div>
-            </div>
-            <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
-                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                <span class="visually-hidden">Previous</span>
-            </button>
-            <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
-                <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                <span class="visually-hidden">Next</span>
-            </button>
-        </div>
-    </main>
+  <section class="series">
+    <div class="head">
+      <h2>What am I looking at?</h2>
+      <div><p>Altered States: rust, rain, shadow and light, a step away from recognizable.</p>
+      <a class="go" href="/altered-states/">Open Altered States</a></div>
+    </div>
+    <div class="row">
+      <img style="--r:1387/2080" src="/altered-states/dumpster.jpg" width="1387" height="2080" loading="lazy" alt="Rust and turquoise paint running down dark green metal">
+      <img style="--r:1512/2016" src="/altered-states/sidewalk%20reflection.jpg" width="1512" height="2016" loading="lazy" alt="Bare branches reflected in water on a blue-gray sidewalk">
+      <img style="--r:1165/1553" src="/altered-states/rocks.webp" width="1165" height="1553" loading="lazy" alt="Overlapping angular rocks in blue, gray and tan">
+    </div>
+  </section>
 
+  <section class="words">
+    <div class="me">
+      <img src="/about/michael-bird-portrait.jpg" width="2316" height="3088" loading="lazy" alt="Portrait of Michael Bird, broken into blocks of color">
+      <div>
+        <h2>Michael Bird</h2>
+        <p>The camera provides the catalyst for not just exploring the world but also finding a deeper communion with life in all its forms.</p>
+        <a class="go" href="/mebabout.html">About Michael</a>
+      </div>
+    </div>
+    <div>
+      <h2>Five Reasons to Forget About Golden Hour</h2>
+      <p>Number three: shadows can add to the composition but can mess with dynamic range and ruin your chi.</p>
+      <a class="go" href="/blog/golden-hour-tips.html">Read the other four</a>
+    </div>
+  </section>
+</main>
 
-
-    <div id="site-footer"></div>
-
-    <script src="mebshared.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<footer>
+  <span>Prints and licensing: <a href="/mebcontact.html">ask Michael</a></span>
+  <span><a href="/AI/">AI images</a>, kept separate from the photographs</span>
+  <span>© 2026 Michael Bird Photography</span>
+</footer>
 </body>
-
 </html>
